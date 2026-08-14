@@ -1,0 +1,82 @@
+@charset "UTF-8";
+/* id=>#
+class=>. */
+
+* {
+	margin: 0px;
+	padding: 0px;
+	box-sizing: border-box;
+}
+
+
+
+form {
+	border: solid;
+	border-radius: 20px;
+	width: 80%;
+
+}
+
+section {
+
+	margin-top: 50px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+form aside {
+	padding: 10px;
+}
+
+/* form {
+    width: 80%;
+    max-width: 500px;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 30px auto;
+} */
+
+form input,
+form textarea,
+form button {
+	width: 100%;
+	margin-top: 5px;
+	padding: 5px;
+	border: solid 0.5px;
+	border-radius: 20px;
+}
+
+form textarea {
+	height: 100px;
+}
+
+form button {
+	background-color: chartreuse;
+	color: black;
+}
+
+#gender {
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+}
+
+.red {
+	text-align: center;
+	/* border: solid; */
+	padding-top: 50px;
+
+}
+
+.red a {
+	text-align: center;
+	border: solid black 0.5px;
+	width: 50%;
+	background-color: chartreuse;
+	color: black;
+	padding: 10px 55px;
+	border-radius: 20px;
+	text-decoration: none;
+}
